@@ -1,0 +1,9 @@
+chronos-forecasting[extras]>=2.2
+matplotlib
+yfinance
+pandas[pyarrow]
+numpy
+scikit-learn
+scipy
+torch
+torchvision
